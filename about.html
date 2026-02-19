@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABOUT | GADH KUMO LUXURY</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --black: #050505;
+            --white: #FFFFFF;
+            --accent: #0066FF;
+            --gray: #111;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: var(--black); color: var(--white); font-family: 'Inter', sans-serif; overflow-x: hidden; }
+
+        /* Side Navigation Button (Home) */
+        .side-nav {
+            position: fixed;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 1000;
+        }
+        .home-link {
+            background: var(--white);
+            color: var(--black);
+            text-decoration: none;
+            padding: 20px 15px;
+            writing-mode: vertical-rl;
+            text-transform: uppercase;
+            font-weight: 900;
+            letter-spacing: 2px;
+            font-size: 14px;
+            border-radius: 0 10px 10px 0;
+            transition: 0.3s;
+            display: block;
+            transform: rotate(180deg);
+        }
+        .home-link:hover { padding-left: 30px; background: var(--accent); color: white; }
+
+        .container { padding: 60px 8%; }
+
+        /* Header Story */
+        .page-header { margin-bottom: 60px; }
+        .page-header h1 {
+            font-family: 'Archivo Black', sans-serif;
+            font-size: clamp(45px, 10vw, 90px);
+            line-height: 0.8;
+            letter-spacing: -4px;
+            text-transform: uppercase;
+        }
+        .page-header span { color: var(--accent); }
+
+        .story-text {
+            font-size: 18px;
+            line-height: 1.8;
+            color: #ccc;
+            max-width: 800px;
+            margin-bottom: 80px;
+        }
+
+        /* Info Grid (Address & Contact) */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .info-box {
+            background: var(--gray);
+            padding: 40px;
+            border-left: 10px solid var(--accent);
+            transition: 0.3s;
+        }
+        .info-box:hover { background: #1a1a1a; }
+
+        .info-box h2 {
+            font-family: 'Archivo Black', sans-serif;
+            font-size: 24px;
+            margin-bottom: 20px;
+            letter-spacing: -1px;
+            color: var(--white);
+        }
+
+        .info-box p {
+            color: #aaa;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        .info-box a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 900;
+            font-size: 18px;
+            word-break: break-all;
+        }
+
+        /* Action Buttons */
+        .contact-actions {
+            margin-top: 60px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .btn {
+            padding: 20px 40px;
+            font-weight: 900;
+            text-transform: uppercase;
+            text-decoration: none;
+            letter-spacing: 1px;
+            font-size: 14px;
+            border-radius: 4px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: 0.3s;
+        }
+
+        .btn-call { background: var(--white); color: var(--black); }
+        .btn-wa { background: #25D366; color: white; }
+        .btn:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.5); }
+
+        footer {
+            margin-top: 100px;
+            padding: 40px;
+            text-align: center;
+            opacity: 0.3;
+            font-size: 11px;
+            letter-spacing: 2px;
+            border-top: 1px solid #222;
+        }
+
+        @media (max-width: 768px) {
+            .container { padding: 40px 5%; }
+            .btn { width: 100%; justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="side-nav">
+        <a href="index.html" class="home-link">Back to Home</a>
+    </div>
+
+    <div class="container">
+        <div class="page-header" data-aos="fade-down">
+            <h1>OUR <br><span>LEGACY</span></h1>
+        </div>
+
+        <div class="story-text" data-aos="fade-up">
+            <p>Gadh Kumo Luxury Dental Clinic ki shuruaat ek mission ke saath hui—Ramnagar mein world-class dental technology lana. Dr. Ankit Developer ne modern science aur medical ethics ko milakar ek aisa clinic banaya hai jahan patient ko pain-free treatment aur premium hospitality milti hai. Hum believe karte hain ki har muskurahat ek art hai, aur hum us art ke master hain.</p>
+        </div>
+
+        <div class="info-grid">
+            <div class="info-box" data-aos="fade-right">
+                <h2>VISIT US</h2>
+                <p>Lakhanpur, Shivlalpur Chungi, Kotdwar Rd,</p>
+                <p>near Army Canteen, Karanpur, Ramnagar,</p>
+                <p>Uttarakhand 244715</p>
+                <a href="https://maps.google.com/?q=Gadh+Kumo+Dental+Ramnagar" target="_blank">View on Maps <i class="fas fa-map-marker-alt"></i></a>
+            </div>
+
+            <div class="info-box" data-aos="fade-left">
+                <h2>GET IN TOUCH</h2>
+                <p>Official Support Email:</p>
+                <a href="mailto:ar8006650525@gmail.com">ar8006650525@gmail.com</a>
+                <p style="margin-top: 20px;">Support Timings:</p>
+                <p style="color: white; font-weight: 700;">Mon - Sat: 10:00 AM - 08:00 PM</p>
+            </div>
+        </div>
+
+        <div class="contact-actions" data-aos="zoom-in">
+            <a href="tel:6396292622" class="btn btn-call">
+                <i class="fas fa-phone-alt"></i> Call Dr. Ankit
+            </a>
+            <a href="https://wa.me/916396292622" class="btn btn-wa">
+                <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+            </a>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 GADH KUMO LUXURY DENTAL | RAMNAGAR, UK
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
+</body>
+</html>

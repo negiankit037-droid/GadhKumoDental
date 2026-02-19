@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SERVICES | GADH KUMO LUXURY</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --black: #050505;
+            --white: #FFFFFF;
+            --accent: #0066FF;
+            --card-bg: #111111;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body { 
+            background-color: var(--black); 
+            color: var(--white); 
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Home Button (Side) */
+        .side-nav {
+            position: fixed;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 1000;
+        }
+        .home-link {
+            background: var(--white);
+            color: var(--black);
+            text-decoration: none;
+            padding: 20px 15px;
+            writing-mode: vertical-rl;
+            text-transform: uppercase;
+            font-weight: 900;
+            letter-spacing: 2px;
+            font-size: 14px;
+            border-radius: 0 10px 10px 0;
+            transition: 0.3s;
+            display: block;
+            transform: rotate(180deg);
+        }
+        .home-link:hover { padding-left: 30px; background: var(--accent); color: white; }
+
+        .container { padding: 60px 8%; }
+
+        /* Page Title */
+        .page-header {
+            margin-bottom: 80px;
+            text-align: left;
+        }
+        .page-title {
+            font-family: 'Archivo Black', sans-serif;
+            font-size: clamp(40px, 10vw, 80px);
+            line-height: 0.9;
+            text-transform: uppercase;
+            letter-spacing: -3px;
+        }
+        .page-title span { color: var(--accent); }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--card-bg);
+            padding: 50px 40px;
+            border: 1px solid #222;
+            transition: 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--accent);
+            transform: translateY(100%);
+            transition: 0.5s;
+            z-index: -1;
+        }
+
+        .service-card:hover::before {
+            transform: translateY(0);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--accent);
+        }
+
+        .service-card i {
+            font-size: 50px;
+            color: var(--accent);
+            margin-bottom: 30px;
+            transition: 0.3s;
+        }
+        .service-card:hover i, .service-card:hover h3, .service-card:hover p {
+            color: white;
+        }
+
+        .service-card h3 {
+            font-family: 'Archivo Black', sans-serif;
+            font-size: 24px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+
+        .service-card p {
+            color: #888;
+            line-height: 1.6;
+            font-size: 15px;
+        }
+
+        /* CTA Section */
+        .cta-bottom {
+            margin-top: 100px;
+            text-align: center;
+            background: var(--accent);
+            padding: 80px 40px;
+        }
+        .cta-bottom h2 {
+            font-family: 'Archivo Black', sans-serif;
+            font-size: clamp(30px, 6vw, 50px);
+            margin-bottom: 30px;
+            text-transform: uppercase;
+        }
+        .book-btn {
+            background: var(--white);
+            color: var(--black);
+            padding: 20px 50px;
+            text-decoration: none;
+            font-weight: 900;
+            text-transform: uppercase;
+            display: inline-block;
+            transition: 0.3s;
+        }
+        .book-btn:hover { background: var(--black); color: white; }
+
+        footer {
+            padding: 40px;
+            text-align: center;
+            opacity: 0.4;
+            font-size: 12px;
+            letter-spacing: 1px;
+        }
+
+        @media (max-width: 768px) {
+            .page-title { text-align: center; }
+            .container { padding: 40px 5%; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="side-nav">
+        <a href="index.html" class="home-link">Back to Home</a>
+    </div>
+
+    <div class="container">
+        <div class="page-header" data-aos="fade-down">
+            <h1 class="page-title">OUR <br><span>SPECIALTIES</span></h1>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                <i class="fas fa-tooth"></i>
+                <h3>Root Canal</h3>
+                <p>Advanced laser-guided treatment to save your natural teeth with zero pain and maximum precision.</p>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                <i class="fas fa-teeth"></i>
+                <h3>Dental Implants</h3>
+                <p>High-grade titanium implants for permanent, natural-looking tooth replacement that lasts a lifetime.</p>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                <i class="fas fa-grin-stars"></i>
+                <h3>Smile Design</h3>
+                <p>Cosmetic veneers and bonding to give you that Hollywood smile you've always dreamed of.</p>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                <i class="fas fa-teeth-opening"></i>
+                <h3>Orthodontics</h3>
+                <p>Clear aligners (Invisalign) and modern braces to fix misaligned teeth comfortably.</p>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+                <i class="fas fa-vial"></i>
+                <h3>Teeth Whitening</h3>
+                <p>Professional grade bleaching for 10x brighter results in just a single 45-minute session.</p>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="600">
+                <i class="fas fa-shield-virus"></i>
+                <h3>Oral Surgery</h3>
+                <p>Expert surgical extractions and wisdom tooth removal under sterile, high-tech conditions.</p>
+            </div>
+        </div>
+    </div>
+
+    <section class="cta-bottom" data-aos="zoom-in">
+        <h2>Ready for a <br>Consultation?</h2>
+        <a href="https://wa.me/916396292622" class="book-btn">Book Now</a>
+    </section>
+
+    <footer>
+        &copy; 2026 GADH KUMO LUXURY DENTAL | SERVICES PAGE
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
+</body>
+</html>

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GADH KUMO | LUXURY DENTAL</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --black: #050505;
+            --white: #FFFFFF;
+            --accent: #0066FF; /* Electric Blue */
+            --gray: #1a1a1a;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body { 
+            background-color: var(--black); 
+            color: var(--white); 
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        /* 1. SIDE NAVIGATION (SERVICES & ABOUT) */
+        .side-nav {
+            position: fixed;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .nav-side-btn {
+            color: white;
+            text-decoration: none;
+            padding: 20px 15px;
+            writing-mode: vertical-rl;
+            text-transform: uppercase;
+            font-weight: 900;
+            letter-spacing: 2px;
+            font-size: 13px;
+            border-radius: 12px 0 0 12px;
+            transition: 0.3s;
+            display: block;
+            text-align: center;
+        }
+
+        .btn-services { background: var(--accent); }
+        .btn-about { background: var(--white); color: var(--black); }
+
+        .nav-side-btn:hover { padding-right: 35px; filter: brightness(1.2); }
+
+        /* 2. WHATSAPP FIXED ICON (ICON ONLY) */
+        .wa-float {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            background: #25D366;
+            color: white;
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 35px;
+            z-index: 1000;
+            text-decoration: none;
+            box-shadow: 0 15px 40px rgba(37,211,102,0.4);
+            transition: 0.4s;
+        }
+        .wa-float:hover { transform: scale(1.1) rotate(15deg); }
+
+        /* 3. HERO SECTION & CLINIC NAME */
+        .container { padding: 40px 6%; }
+
+        .clinic-header {
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .clinic-name {
+            font-family: 'Archivo Black', sans-serif;
+            font-size: clamp(45px, 14vw, 110px); /* Massive Font */
+            line-height: 0.8;
+            letter-spacing: -5px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .clinic-name span {
+            color: var(--accent);
+            display: block;
+        }
+
+        .book-btn {
+            display: block;
+            width: fit-content;
+            margin: 50px auto;
+            background: var(--white);
+            color: var(--black);
+            padding: 25px 60px;
+            font-weight: 900;
+            text-transform: uppercase;
+            font-size: 18px;
+            text-decoration: none;
+            letter-spacing: 2px;
+            transition: 0.4s;
+            border: 2px solid var(--white);
+            border-radius: 4px;
+        }
+        .book-btn:hover { background: transparent; color: var(--white); }
+
+        /* 4. DOCTOR SECTION (IMAGE + BIO) */
+        .dr-section {
+            margin-top: 80px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-bottom: 100px;
+        }
+
+        .dr-photo-wrapper {
+            width: 100%;
+            max-width: 500px;
+            position: relative;
+        }
+
+        .dr-photo-wrapper img {
+            width: 100%;
+            border-radius: 10px;
+            filter: contrast(1.1) brightness(0.9);
+            border: 1px solid #333;
+            transition: 0.5s;
+            display: block;
+        }
+
+        .dr-bio {
+            background: var(--gray);
+            padding: 50px;
+            margin-top: -60px; /* Overlap effect */
+            width: 92%;
+            max-width: 650px;
+            position: relative;
+            z-index: 2;
+            border-left: 12px solid var(--accent);
+            box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+        }
+
+        .dr-bio h2 {
+            font-family: 'Archivo Black', sans-serif;
+            font-size: 35px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: -1px;
+        }
+
+        .dr-bio p {
+            font-size: 17px;
+            line-height: 1.8;
+            color: #bbb;
+            margin-bottom: 20px;
+        }
+
+        .dr-tag {
+            font-weight: 900;
+            color: var(--accent);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* 5. FOOTER */
+        footer {
+            padding: 60px 0;
+            text-align: center;
+            border-top: 1px solid #222;
+            font-size: 11px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            opacity: 0.4;
+        }
+
+        /* RESPONSIVE FIXES */
+        @media (min-width: 992px) {
+            .dr-section { 
+                flex-direction: row; 
+                justify-content: center; 
+                gap: 0; 
+                padding: 120px 0; 
+            }
+            .dr-bio { 
+                margin-top: 0; 
+                margin-left: -80px; 
+            }
+        }
+
+        @media (max-width: 768px) {
+            .clinic-name { letter-spacing: -2px; }
+            .book-btn { width: 100%; text-align: center; padding: 20px; }
+            .dr-bio { padding: 30px; }
+        }
+    </style>
+</head>
+<body>
+
+    <a href="https://wa.me/916396292622" class="wa-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <div class="side-nav">
+        <a href="service.html" class="nav-side-btn btn-services">Our Services</a>
+        <a href="about.html" class="nav-side-btn btn-about">About Clinic</a>
+    </div>
+
+    <div class="container">
+        <div class="clinic-header" data-aos="zoom-out" data-aos-duration="1200">
+            <h1 class="clinic-name">GADH KUMO <span>DENTAL</span></h1>
+            <a href="https://wa.me/916396292622" class="book-btn">Book Appointment</a>
+        </div>
+
+        <div class="dr-section">
+            <div class="dr-photo-wrapper" data-aos="fade-right" data-aos-duration="1000">
+                <img src="dr.jpg" alt="Dr. Ankit Developer">
+            </div>
+            <div class="dr-bio" data-aos="fade-left" data-aos-duration="1000">
+                <p class="dr-tag">Master Surgeon</p>
+                <h2>Dr. Ankit Developer</h2>
+                <p>Senior Implantologist & Laser Specialist. Modern dentistry ke innovator, Dr. Ankit ne Gadh Kumo ko ek luxury medical destination banaya hai. Unka focus dard-mukt (painless) technology aur perfect aesthetic results par rehta hai.</p>
+                <div style="font-weight: 900; color: var(--accent);">BDS, MDS | 10+ YEARS CLINICAL EXCELLENCE</div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 GADH KUMO LUXURY DENTAL | DESIGNED BY ANKIT DEVELOPER
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ 
+            duration: 1000, 
+            once: true,
+            mirror: false 
+        });
+    </script>
+</body>
+</html>
